@@ -1,0 +1,69 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <SolidColorBrush x:Key="Blue500Brush" Color="{StaticResource Blue500}"/>
+    <SolidColorBrush x:Key="Blue600Brush" Color="{StaticResource Blue600}"/>
+    <SolidColorBrush x:Key="Blue700Brush" Color="{StaticResource Blue700}"/>
+    <SolidColorBrush x:Key="Blue50Brush" Color="{StaticResource Blue50}"/>
+
+    <SolidColorBrush x:Key="Purple500Brush" Color="{StaticResource Purple500}"/>
+    <SolidColorBrush x:Key="Purple600Brush" Color="{StaticResource Purple600}"/>
+    <SolidColorBrush x:Key="Purple50Brush" Color="{StaticResource Purple50}"/>
+
+    <SolidColorBrush x:Key="Green500Brush" Color="{StaticResource Green500}"/>
+    <SolidColorBrush x:Key="Green600Brush" Color="{StaticResource Green600}"/>
+    <SolidColorBrush x:Key="Green50Brush" Color="{StaticResource Green50}"/>
+
+    <SolidColorBrush x:Key="Yellow500Brush" Color="{StaticResource Yellow500}"/>
+    <SolidColorBrush x:Key="Yellow600Brush" Color="{StaticResource Yellow600}"/>
+    <SolidColorBrush x:Key="Yellow50Brush" Color="{StaticResource Yellow50}"/>
+    <SolidColorBrush x:Key="Yellow100Brush" Color="{StaticResource Yellow100}"/>
+
+    <SolidColorBrush x:Key="Red500Brush" Color="{StaticResource Red500}"/>
+    <SolidColorBrush x:Key="Red600Brush" Color="{StaticResource Red600}"/>
+    <SolidColorBrush x:Key="Red50Brush" Color="{StaticResource Red50}"/>
+
+    <SolidColorBrush x:Key="Pink500Brush" Color="{StaticResource Pink500}"/>
+    <SolidColorBrush x:Key="Pink600Brush" Color="{StaticResource Pink600}"/>
+    <SolidColorBrush x:Key="Pink50Brush" Color="{StaticResource Pink50}"/>
+
+    <SolidColorBrush x:Key="Orange500Brush" Color="{StaticResource Orange500}"/>
+    <SolidColorBrush x:Key="Orange600Brush" Color="{StaticResource Orange600}"/>
+    <SolidColorBrush x:Key="Orange50Brush" Color="{StaticResource Orange50}"/>
+
+    <SolidColorBrush x:Key="Gray900Brush" Color="{StaticResource Gray900}"/>
+    <SolidColorBrush x:Key="Gray800Brush" Color="{StaticResource Gray800}"/>
+    <SolidColorBrush x:Key="Gray700Brush" Color="{StaticResource Gray700}"/>
+    <SolidColorBrush x:Key="Gray600Brush" Color="{StaticResource Gray600}"/>
+    <SolidColorBrush x:Key="Gray500Brush" Color="{StaticResource Gray500}"/>
+    <SolidColorBrush x:Key="Gray400Brush" Color="{StaticResource Gray400}"/>
+    <SolidColorBrush x:Key="Gray300Brush" Color="{StaticResource Gray300}"/>
+    <SolidColorBrush x:Key="Gray200Brush" Color="{StaticResource Gray200}"/>
+    <SolidColorBrush x:Key="Gray100Brush" Color="{StaticResource Gray100}"/>
+    <SolidColorBrush x:Key="Gray50Brush" Color="{StaticResource Gray50}"/>
+    <SolidColorBrush x:Key="WhiteBrush" Color="{StaticResource White}"/>
+    <SolidColorBrush x:Key="White" Color="{StaticResource White}"/>
+    <SolidColorBrush x:Key="BlackBrush" Color="{StaticResource Black}"/>
+
+    <LinearGradientBrush x:Key="BluePurpleGradient" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="{StaticResource Blue500}" Offset="0"/>
+        <GradientStop Color="{StaticResource Purple600}" Offset="1"/>
+    </LinearGradientBrush>
+
+    <LinearGradientBrush x:Key="BackgroundGradient" StartPoint="0,0" EndPoint="1,1">
+        <GradientStop Color="#F1F5F9" Offset="0"/>
+        <GradientStop Color="#E2E8F0" Offset="1"/>
+    </LinearGradientBrush>
+    
+    <SolidColorBrush x:Key="WhiteBrush80" Color="#CCFFFFFF"/>
+    <SolidColorBrush x:Key="WhiteBrush90" Color="#E6FFFFFF"/>
+    <SolidColorBrush x:Key="WhiteBrush50" Color="#80FFFFFF"/>
+    <SolidColorBrush x:Key="WhiteBrush20" Color="#33FFFFFF"/>
+    <SolidColorBrush x:Key="WhiteBrush10" Color="#1AFFFFFF"/>
+
+    <SolidColorBrush x:Key="BlackBrush50" Color="#80000000"/>
+    <SolidColorBrush x:Key="BlackBrush40" Color="#66000000"/>
+    <SolidColorBrush x:Key="BlackBrush30" Color="#4D000000"/>
+    <SolidColorBrush x:Key="BlackBrush20" Color="#33000000"/>
+    <SolidColorBrush x:Key="BlackBrush10" Color="#1A000000"/>
+</ResourceDictionary>

@@ -1,0 +1,24 @@
+﻿<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+                    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+
+    <DropShadowEffect x:Key="CardShadow" 
+          Color="#40000000" 
+          Direction="270" 
+          ShadowDepth="4" 
+          BlurRadius="20" 
+          Opacity="0.15"/>
+
+    <DropShadowEffect x:Key="CardShadowLarge" 
+          Color="#50000000" 
+          Direction="270" 
+          ShadowDepth="8" 
+          BlurRadius="32" 
+          Opacity="0.2"/>
+
+    <DropShadowEffect x:Key="ButtonShadow" 
+          Color="#30000000" 
+          Direction="270" 
+          ShadowDepth="2" 
+          BlurRadius="8" 
+          Opacity="0.1"/>
+</ResourceDictionary>
